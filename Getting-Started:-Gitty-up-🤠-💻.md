@@ -49,3 +49,13 @@ By doing this, you make it clear to others that you're working on this task. Mul
 
 On the issues page, you can leave comments to ask questions or give updates to how things are going. Only close the issue once you've completed everything. 
 
+
+### Other cool resources
+***
+
+[A Simple Guide to git](https://rogerdudler.github.io/git-guide/)
+
+[Learn Git Branching](https://learngitbranching.js.org/)
+
+[Git GUI Clients (use a GUI window instead of terminal)](https://git-scm.com/downloads/guis)
+
