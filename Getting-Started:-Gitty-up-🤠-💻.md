@@ -10,7 +10,7 @@ Similar to how git is great for managing different versions of code across time,
 
 ### Installing git
 ***
-The first step to take is to get git set up on your machine. To check if you already have git installed, open up a terminal window and type `git`. If you get a message along the lines of 'git: command not found', then you need to install it. If this is the case, follow one of the following links for instructions on how to install git, specific to your operating system:
+The first step to take is to get git set up on your machine. To check if you already have git installed, open up a terminal window and type `git`. If you get a message along the lines of `git: command not found`, then you'll need to install it. If this is the case, follow one of the following links for instructions on how to install git, specific to your operating system:
 
 [Installing git on Mac](http://git-scm.com/download/mac)
 
@@ -48,8 +48,13 @@ When working with GitHub repositories, there are four different layers to be awa
 
 Now, as other users make updates and you wish to obtain the most recent version of the repository on your computer, you can use the `git pull` command. This takes the most recent snapshot of the repository and merges it with your existing workspace, which also makes it safe for you to push your code to the GitHub repository.
 
+
 ![git diagram](https://i.stack.imgur.com/MgaV9.png)
 
+Some good workflow tips when contributing to a GitHub repository include:
+* When you begin your work session, `git pull` to update your local workspace with the most recent version of the code.
+* Make edits to your code, and commit often as you improve your code.
+* When you finish a work session, make sure to commit and push your changes to the remote repository so others users can pull the most up-to-date version of the project and continue working on it.
 
 
 ### Setting up your GitHub Account
