@@ -29,7 +29,9 @@ You won't need to use this for working on the sats repository however, because t
 ***
 Head over to [GitHub](https://github.com/) (this site) and make an account.
 
-## Getting started with Sats Software
+### Getting started with Sats Software
+***
+
 Now that you have a git installed on your computer and a GitHub account created, slack message your GitHub username to either `@Natalie Cygan` or `@katie` to get added to this repository.
 
 Once you get added to the repository and accept the invitation that comes through your inbox, you'll be ready to start contributing. First, clone the repository to your computer with the `git clone` command:
