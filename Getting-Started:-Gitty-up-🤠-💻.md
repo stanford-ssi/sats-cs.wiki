@@ -18,6 +18,8 @@ The first step to take is to get git set up on your machine. Follow one of the f
 
 [Installing git on Linux](http://git-scm.com/book/en/Getting-Started-Installing-Git)
 
+Slack message `@Natalie Cygan` if you have difficulty installing git
+
 ### Using Git
 ***
 Now that you have git installed, let's learn a bit about how to use it. To begin a quick example, go ahead and open up a terminal window, and navigate to a directory, or folder, that you want to use version control on. You can do this by using the `cd` command. If we want to set up git version control for this directory, we can use:
