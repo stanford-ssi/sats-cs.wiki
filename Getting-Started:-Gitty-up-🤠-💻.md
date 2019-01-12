@@ -10,7 +10,7 @@ Similar to how git is great for managing different versions of code across time,
 
 ### Installing git
 ***
-The first step to take is to get git set up on your machine. Follow one of the following links for instructions on how to install git, specific to your operating system:
+The first step to take is to get git set up on your machine. To check if you already have git installed, open up a terminal window and type `git`. If you get a message along the lines of 'git: command not found', then you need to install it. If this is the case, follow one of the following links for instructions on how to install git, specific to your operating system:
 
 [Installing git on Mac](http://git-scm.com/download/mac)
 
@@ -25,7 +25,32 @@ Slack message `@Natalie Cygan` if you have difficulty installing git
 Now that you have git installed, let's learn a bit about how to use it. To begin a quick example, go ahead and open up a terminal window, and navigate to a directory, or folder, that you want to use version control on. You can do this by using the `cd` command. If we want to set up git version control for this directory, we can use:
 `git init` 
 
-You won't need to use this for working on the sats repository however, because the `git clone` command that we'll use in a bit will do this for you.
+You won't need to use this for working on the sats repository however, because the `git clone` command will do this for you when you're trying to make a copy of a repository found online:
+
+`git clone git@github.com:[github repo url]`
+
+When working with GitHub repositories, there are four different layers to be aware about:
+1. **Workspace**: This represents the actual folder/directory containing the code files that you can modify, create, and delete to your pleasure. These are all stored _locally_ on your computer.
+2. **Index**: The index tracks files in your workspace and maintains a single snapshot that will update as your workspace does. If you add new files to a repository, you must use the `git add` command to make sure that they get tracks because the index only tracks files it knows exist after all. `add` is your way of telling the index to pay attention to a new file:
+
+    `git add <filename of file to be added>`
+
+    If you want to add all new files and changes to the index:
+
+    `git add --all`
+3. **Local Repository/Commits**: The local repository layer, known as your commits, is a collection of snapshots of the directory accumulated over time. This stores a history of these snapshots, and you can easily revert to any of these if the future changes are undesirable. 
+
+    The `git commit` command allows you to turn the current state of the index layer into a new commit in this layer. When using it, you also need to type a short, descriptive message about the changes you made:
+
+    `git commit -m "<meaningful message goes here>"`
+
+4. **Remote Repository**: The remote repository is very similar to the local commit layer, except this stores a lifelong history of commits across users. In our case, this remote repository is hosted on GitHub, where other users can add their own updates to the code. Once you've made a local commit and wish to update the remote repository, you can use `git push` to do so. 
+
+Now, as other users make updates and you wish to obtain the most recent version of the repository on your computer, you can use the `git pull` command. This takes the most recent snapshot of the repository and merges it with your existing workspace, which also makes it safe for you to push your code to the GitHub repository.
+
+![git diagram](https://i.stack.imgur.com/MgaV9.png)
+
+
 
 ### Setting up your GitHub Account
 ***
@@ -48,11 +73,15 @@ Once you have everything set up, what's left to do is to start working on stuff!
 
 When you want to get started on a specific task, you can go ahead and assign the task to yourself by clicking on the cog-wheel and selecting yourself: 
 ![Assigning yourself to issues](https://raw.githubusercontent.com/stanford-ssi/sats-cs/master/documentation/wiki/images/issues2.png)
+
 By doing this, you make it clear to others that you're working on this task. Multiple people can be assigned to a task, so definitely communicate with others when working on things. 
 
 On the issues page, you can leave comments to ask questions or give updates to how things are going. Only close the issue once you've completed everything. 
 
 
+
+
+If you have any questions, please slack `@Natalie Cygan` 🤗
 ### Other cool resources
 ***
 
