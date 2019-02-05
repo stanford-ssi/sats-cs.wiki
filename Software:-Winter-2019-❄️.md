@@ -27,4 +27,5 @@ get primary startracker built & tested before PDR
 ***
 
 ## Software meeting 2/1
-
+Conversation on how parts fit together and what our large-picture algorithm looks like:
+![meeting flowchart](https://raw.githubusercontent.com/stanford-ssi/sats-cs/master/documentation/wiki/images/Image%20from%20iOS.jpg)
