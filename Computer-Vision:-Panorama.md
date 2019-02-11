@@ -26,4 +26,8 @@ Once we find these points, we need to determine which parts match well to each o
 <img src="https://raw.githubusercontent.com/stanford-ssi/sats-cs/master/documentation/wiki/images/robust_matches.png" alt="matches"/>
 
 ### Stitching Images
-Once the 
+Once the matches are found, we can warp the image onto the output space:
+![warped](https://raw.githubusercontent.com/stanford-ssi/sats-cs/master/documentation/wiki/images/warped.png)
+
+Then we can linearly blend them together:
+![blended](https://raw.githubusercontent.com/stanford-ssi/sats-cs/master/documentation/wiki/images/blended.png)
