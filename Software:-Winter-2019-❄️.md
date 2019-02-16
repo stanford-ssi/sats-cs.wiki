@@ -1,3 +1,24 @@
+## Software meeting 2/15
+Overview:
+- look into policy concerns --> no hard law against what we're doing! 
+- Huge US gov satellite image database: https://earthexplorer.usgs.gov/
+- set up labeling party! look into what labeling software to use 
+- build NN
+     - tensorflow, tree hacks workshop
+     - talk to chandler 
+- on raspberry pi?
+- downlink time?
+- metric for "interesting"
+- camera??
+- knowing what to look at: camera fov, orbit spec 
+To-do:
+- labeling
+     - decide labels (tomorrow) 
+     - determining labeling software (tomorrow)
+     - 400 images / per person / per hour
+- dataset processing 
+
+
 ## Software meeting 1/25
 Todo tasks:
 * Databases/star catalog
