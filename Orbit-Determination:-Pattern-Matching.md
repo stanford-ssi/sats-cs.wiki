@@ -10,4 +10,9 @@ The most challenging part of this project is the idea of determining our exact p
 * "The answer is by breaking the map of the U.S., China, or the world into a large number of tiles, employing a number of neural nets to evaluate a similarity score across each tile, and then quickly providing the tiles that are judged by the system to be most similar to the one originally searched."
     * This idea of assigning similarity scores would be most useful for determining our location. In addition to just visual cues, our search algorithm could factor in the probabilities of different locations based upon previous locations. For example, if our last location determined was in Santiago, Chile under a minute ago, a location in China would be extremely unlikely. This will help filter out results, and we could potentially use this is trim our search each time. 
 
-
+[Reverse Image Search](https://en.wikipedia.org/wiki/Reverse_image_search)
+* Reverse Image Search is most similar to the type of problem that we're trying to solve. Given an image of some object, we wish to be presented with identifying information of such object, which is accomplished through a visual pattern matching search. 
+    * [Scale-invariant feature transform (SIFT)](https://en.wikipedia.org/wiki/Scale-invariant_feature_transform) 
+    * [Maximally stable extremal regions](https://en.wikipedia.org/wiki/Maximally_stable_extremal_regions)
+        * Used as a blob-detection algorithm in images to find correspondences between image elements from two images with different viewpoints. 
+        * [More info & how to](http://www.micc.unifi.it/delbimbo/wp-content/uploads/2011/03/slide_corso/A34%20MSER.pdf)
