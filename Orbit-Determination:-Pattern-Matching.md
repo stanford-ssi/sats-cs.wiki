@@ -22,3 +22,6 @@ PLATFORMS USING SATELLITE IMAGERY](https://pdfs.semanticscholar.org/abfd/d43e546
 * "SURF computes integral image, detects blobs, interest points 
 and orientation vector in both images separately."
 
+[LetSat Cubesat](http://www.letsat.org/)
+* This project has a similar mission to ours. They don't specify the vision algorithms they use, but they do treat this as a face recognition problem. 
+
