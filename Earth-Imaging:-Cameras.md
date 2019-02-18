@@ -1,0 +1,1 @@
+[Figure out the theoretical field of view, resolution, and other useful optical properties of a small camera on a cubesat in Low Earth Orbit](http://oresat.org/field-of-view/)
