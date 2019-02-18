@@ -16,3 +16,9 @@ The most challenging part of this project is the idea of determining our exact p
     * [Maximally stable extremal regions](https://en.wikipedia.org/wiki/Maximally_stable_extremal_regions)
         * Used as a blob-detection algorithm in images to find correspondences between image elements from two images with different viewpoints. 
         * [More info & how to](http://www.micc.unifi.it/delbimbo/wp-content/uploads/2011/03/slide_corso/A34%20MSER.pdf)
+
+[AUTOMATIC GEOLOCATION OF TARGETS TRACKED BY AERIAL IMAGING 
+PLATFORMS USING SATELLITE IMAGERY](https://pdfs.semanticscholar.org/abfd/d43e54685fbfead8ecadcf36d7defc737a93.pdf)
+* "SURF computes integral image, detects blobs, interest points 
+and orientation vector in both images separately."
+
