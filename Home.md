@@ -2,6 +2,7 @@
 
 Welcome to Sats Software! We're working on a lot of exciting things for QuickSat, including orbit determination from images of the earth, classification of pictures taken, and star tracking algorithms. There are tons of cool projects to work on, and a lot of awesome skills to learn from them. 
 
+Feel free to message `@Natalie Cygan` on Slack with any questions or interest in the projects!
 
 
 # Image Classification & Segmentation 
