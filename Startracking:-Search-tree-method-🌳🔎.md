@@ -1,1 +1,2 @@
 ### Inspiration and reference
+[A Star Pattern Recognition Algorithm for Satellite Attitude Determination by M. D. Pham, K. S. Low, Chen Shoushun and Y. T. Xing](http://www3.ntu.edu.sg/home/eechenss/Papers/conf-2012-A%20Star%20Pattern%20Recognition%20Algorithm%20for%20Satellite%20Attitude%20Determination.pdf)
