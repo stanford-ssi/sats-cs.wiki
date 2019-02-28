@@ -1,5 +1,8 @@
 The most challenging part of this project is the idea of determining our exact position on the globe from the pixels in an image. 
 
+Based on [this article](http://oresat.org/field-of-view/) about the FOV in cubesats, images will be contain 325 km x 450 km of area (about the size of Iowa). 510,064,472 km^2 / (325 km x 450 km)  = ~ 3488 images to capture the whole planet. 
+ 
+
 ### Readings & Research
 [Google PlaNet: Photo Geolocation with Convolutional Neural Networks](https://ai.google/research/pubs/pub45488)
 * This seems to be more about classification of images to their geographic region based upon landmarks, climate, vegetation, road markings, and other visual cues. 
