@@ -26,3 +26,5 @@ Some images we wouldn't sent back to us would be those that are heavily occluded
 * Inquire into on-board memory requirement for storing all such images
     * research SSDs
 
+
+
