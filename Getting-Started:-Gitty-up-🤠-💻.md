@@ -61,32 +61,6 @@ Some good workflow tips when contributing to a GitHub repository include:
 ***
 Head over to [GitHub](https://github.com/) (this site) and make an account.
 
-### Getting started with Sats Software
-***
-
-Now that you have a git installed on your computer and a GitHub account created, slack message your GitHub username to either `@Natalie Cygan` or `@katie` to get added to this repository.
-
-Once you get added to the repository and accept the invitation that comes through your inbox, you'll be ready to start contributing. First, clone the repository to your computer with the `git clone` command:
-
-`git clone git@github.com:stanford-ssi/sats-cs.git`
-
-This will create a new directory called sats-cs, where you'll see all the code for project currently. From here, you can go ahead and work on code and add new files for them to eventually be updated into our repository.
-
-### Working on projects
-***
-Once you have everything set up, what's left to do is to start working on stuff! Sats software has a bunch of projects to work on, and you might be wondering where to start. The best thing to do is to go over to the "Issues" tab, where we keep track of tasks and parts of the projects that need to be completed. You can read over these tasks to see what's interesting to you. 
-
-When you want to get started on a specific task, you can go ahead and assign the task to yourself by clicking on the cog-wheel and selecting yourself: 
-![Assigning yourself to issues](https://raw.githubusercontent.com/stanford-ssi/sats-cs/master/documentation/wiki/images/issues2.png)
-
-By doing this, you make it clear to others that you're working on this task. Multiple people can be assigned to a task, so definitely communicate with others when working on things. 
-
-On the issues page, you can leave comments to ask questions or give updates to how things are going. Only close the issue once you've completed everything. 
-
-
-
-
-If you have any questions, please slack `@Natalie Cygan` 🤗
 ### Other cool resources
 ***
 
